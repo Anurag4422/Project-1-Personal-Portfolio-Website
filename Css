@@ -1,0 +1,99 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+/* Sections */
+section {
+    padding: 30px;
+    margin: 20px auto;
+    width: 80%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+/* Skills */
+ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+ul li {
+    background: #1e3a8a;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* Projects */
+ol li {
+    margin-bottom: 10px;
+}
+
+/* Form */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #1e3a8a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3749b7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    section {
+        width: 95%;
+    }
+
+    ul {
+        flex-direction: column;
+    }
+}
